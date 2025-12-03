@@ -1,0 +1,13 @@
+# Visual Studio
+Debug/
+Release/
+x64/
+*.exe
+*.pdb
+*.obj
+*.idb
+*.ilk
+
+# 第三方库
+对象Petri网/rapidjson/
+.vs/
